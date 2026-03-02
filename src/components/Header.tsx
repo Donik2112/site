@@ -29,16 +29,21 @@ export function Header() {
             transition={{ duration: 0.2 }}
           >
             <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-primary to-accent"></div>
-            <span className="font-semibold text-lg">OnePoint Support</span>
+            <span className="font-semibold text-lg">Enterprise Refurbished</span>
           </motion.div>
           <nav className="hidden md:flex items-center space-x-6">
-            {["Services", "Infrastructure", "Support", "Clients"].map((item) => (
+            {[
+              { label: "Решения", href: "#services" },
+              { label: "Сервисы", href: "#infrastructure" },
+              { label: "Экспертиза", href: "#support" },
+              { label: "Проекты", href: "#clients" },
+            ].map((item) => (
               <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
+                key={item.label}
+                href={item.href}
                 className="text-sm text-muted-foreground hover:text-foreground transition-all duration-200 relative group"
               >
-                {item}
+                {item.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent transition-all duration-300 group-hover:w-full"></span>
               </a>
             ))}
@@ -46,10 +51,10 @@ export function Header() {
         </div>
         <div className="flex items-center space-x-4">
           <Button variant="ghost" className="hidden md:inline-flex hover:bg-primary/10">
-            Sign In
+            Войти
           </Button>
           <Button className="bg-gradient-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 active:scale-95">
-            Get Started
+            Связаться
           </Button>
         </div>
       </div>
