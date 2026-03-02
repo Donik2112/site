@@ -69,7 +69,7 @@ export function HeroSection() {
       <div className="container mx-auto px-4 text-center relative z-10">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
           <Badge variant="secondary" className="mb-6 px-4 py-2 bg-primary/10 border-primary/20 hover:bg-primary/20 transition-colors duration-300">
-            ✨ Корпоративный класс с быстрыми сроками
+            One Point · B2B IT · Enterprise Refurbished
           </Badge>
         </motion.div>
 
@@ -79,9 +79,9 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
         >
-          Enterprise Refurbished —
+          Enterprise Refurbished + поддержка 24×7 —
           <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient">
-            {" "}восстановленное и протестированное оборудование
+            {" "}One Point
           </span>
         </motion.h1>
 
@@ -91,8 +91,8 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          Подготовка к эксплуатации по регламенту, поставка обычно за 1–2 недели из наличия и стоимость ниже
-          официального канала за счёт оплаты реального ресурса оборудования.
+          Корпоративное железо без ожидания производства: поставка 1–2 недели из наличия. SLA в цифрах.
+          Гарантия до 10 лет.
         </motion.p>
 
         <motion.div
@@ -102,12 +102,12 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.3 }}
         >
           <Button size="lg" className="w-full sm:w-auto bg-gradient-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 active:scale-95 group">
-            Запросить предложение
+            Запросить расчёт / КП
             <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform duration-300" />
           </Button>
           <Button variant="outline" size="lg" className="w-full sm:w-auto border-primary/30 hover:bg-primary/10 hover:border-primary/50 transition-all duration-300 hover:scale-105 active:scale-95 group">
             <Play className="mr-2 h-4 w-4 group-hover:scale-110 transition-transform duration-300" />
-            Посмотреть решения
+            Получить консультацию
           </Button>
         </motion.div>
 
@@ -121,7 +121,7 @@ export function HeroSection() {
             <div className="floating-card absolute top-16 left-16 w-40 h-28 bg-card/80 backdrop-blur-sm border border-primary/20 rounded-2xl shadow-lg p-4"><div className="text-xs text-muted-foreground mb-2">Срок поставки</div><div className="text-xl font-semibold">1–2 недели</div></div>
             <div className="floating-card absolute top-12 right-20 w-44 h-28 bg-card/80 backdrop-blur-sm border border-primary/20 rounded-2xl shadow-lg p-4"><div className="text-xs text-muted-foreground mb-2">Гарантия</div><div className="text-xl font-semibold">до 10 лет</div></div>
             <div className="floating-card absolute bottom-20 left-12 w-48 h-32 bg-card/80 backdrop-blur-sm border border-primary/20 rounded-2xl shadow-lg p-4"><div className="text-xs text-muted-foreground mb-2">24×7 сервис</div><div className="text-sm">Мониторинг, алерты, восстановление по SLA</div></div>
-            <div className="floating-card absolute bottom-24 right-20 w-48 h-32 bg-card/80 backdrop-blur-sm border border-primary/20 rounded-2xl shadow-lg p-4"><div className="text-xs text-muted-foreground mb-2">Подходит для</div><div className="text-sm">DR/Backup, VDI, тестовых сред, масштабирования</div></div>
+            <div className="floating-card absolute bottom-24 right-20 w-48 h-32 bg-card/80 backdrop-blur-sm border border-primary/20 rounded-2xl shadow-lg p-4"><div className="text-xs text-muted-foreground mb-2">Подходит для</div><div className="text-sm">DR/Backup, VDI, тест/вторичных сред и масштабирования</div></div>
           </div>
         </motion.div>
       </div>

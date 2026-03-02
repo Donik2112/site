@@ -3,13 +3,19 @@ import { Button } from "./ui/button";
 import { Copy, Check, Server } from "lucide-react";
 import { motion } from "motion/react";
 
-const specExample = `О компании
+const specExample = `One Point — Enterprise Refurbished + TPM
 
-15+ лет в IT, 5+ лет в DevOps
-Эксперты по CI/CD, IaC, мониторингу и безопасности
-Стек: AWS, Azure, Proxmox VE, VMware, Kubernetes, Docker Swarm,
-Terraform, Ansible, Helm, Prometheus, Grafana, ELK, Loki, Argo CD, Jenkins
-Опыт: KIVORK, NOVENTIQ, CSSSR, Kazdream, BI GROUP`;
+Что поставляем:
+• Восстановленное и протестированное оборудование корпоративного класса
+• Подготовка по регламенту перед вводом в эксплуатацию
+• Поставка обычно за 1–2 недели из наличия
+
+Для чего подходит:
+• Расширение мощностей, DR/Backup, VDI
+• Тестовые/вторичные среды и масштабирование
+
+Сервис:
+• Поддержка 24×7, SLA в цифрах, гарантия до 10 лет`;
 
 export function CodeSection() {
   const [copied, setCopied] = useState(false);
@@ -24,12 +30,12 @@ export function CodeSection() {
   const displaySpecs = () => {
     setSpecLines([]);
     const lines = [
-      "Проверка текущей инфраструктуры...",
-      "✓ Оценка CI/CD и релизного процесса",
-      "✓ Аудит надёжности и отказоустойчивости",
-      "✓ Проверка мониторинга и логирования",
-      "✓ Формирование roadmap оптимизаций",
-      "Готово к запуску проекта",
+      "Проверка требований и конфигурации...",
+      "✓ Формирование спецификации Enterprise Refurbished",
+      "✓ Согласование сроков поставки 1–2 недели",
+      "✓ Фиксация SLA: реакция/восстановление/эскалации",
+      "✓ Подготовка условий гарантии до 10 лет",
+      "Готово к запуску поставки и сопровождения",
     ];
 
     lines.forEach((line, index) => {
@@ -47,14 +53,14 @@ export function CodeSection() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
           <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-6">Команда с подтверждённой <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">экспертизой</span></h2>
-            <p className="text-lg text-muted-foreground mb-6">Работаем с международными и локальными компаниями, автоматизируем инфраструктуру, снижаем издержки и ускоряем релизы.</p>
+            <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-6">Enterprise Refurbished для <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">задач B2B</span></h2>
+            <p className="text-lg text-muted-foreground mb-6">One Point закрывает цикл: подбор и поставка оборудования, SLA-поддержка 24×7 и сервисная отчётность.</p>
             <ul className="space-y-3 mb-8">
               {[
-                "Infrastructure as Code: Terraform, Ansible, Helm",
-                "Kubernetes / Docker, On-Prem и Cloud",
-                "CI/CD: Argo CD, Jenkins, GitLab CI, Bitbucket Pipelines",
-                "Observability: Prometheus, Grafana, ELK, Loki, Sentry",
+                "Срок поставки обычно 1–2 недели из наличия",
+                "Стоимость ниже официального канала",
+                "SLA фиксируется цифрами и условиями выезда",
+                "Гарантия One Point до 10 лет",
               ].map((item, index) => (
                 <motion.li key={index} className="flex items-center space-x-3" initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: index * 0.1 }}>
                   <div className="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0"><Check className="h-3 w-3 text-primary" /></div>
@@ -64,7 +70,7 @@ export function CodeSection() {
             </ul>
             <Button onClick={displaySpecs} className="bg-gradient-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 active:scale-95">
               <Server className="mr-2 h-4 w-4" />
-              Запустить аудит
+              Запросить аудит и КП
             </Button>
           </motion.div>
 

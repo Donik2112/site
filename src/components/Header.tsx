@@ -29,14 +29,14 @@ export function Header() {
             transition={{ duration: 0.2 }}
           >
             <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-primary to-accent"></div>
-            <span className="font-semibold text-lg">Enterprise Refurbished</span>
+            <span className="font-semibold text-lg">One Point</span>
           </motion.div>
           <nav className="hidden md:flex items-center space-x-6">
             {[
-              { label: "Решения", href: "#services" },
-              { label: "Сервисы", href: "#infrastructure" },
-              { label: "Экспертиза", href: "#support" },
-              { label: "Проекты", href: "#clients" },
+              { label: "Почему One Point", href: "#services" },
+              { label: "Поддержка и SLA", href: "#infrastructure" },
+              { label: "Как мы работаем", href: "#support" },
+              { label: "FAQ", href: "#clients" },
             ].map((item) => (
               <a
                 key={item.label}
@@ -51,10 +51,10 @@ export function Header() {
         </div>
         <div className="flex items-center space-x-4">
           <Button variant="ghost" className="hidden md:inline-flex hover:bg-primary/10">
-            Войти
+            Получить консультацию
           </Button>
           <Button className="bg-gradient-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 hover:scale-105 active:scale-95">
-            Связаться
+            Запросить расчёт / КП
           </Button>
         </div>
       </div>
