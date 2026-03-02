@@ -6,42 +6,42 @@ import { motion } from "motion/react";
 
 const plans = [
   {
-    name: "Infrastructure & Reliability",
+    name: "Поддержка 24×7",
     price: "Custom",
-    description: "Надёжная платформа для production-нагрузок",
+    description: "Контроль состояния, алерты и восстановление по SLA",
     features: [
-      "Kubernetes / Docker",
-      "Terraform, Ansible, Helm",
-      "Резервное копирование и восстановление",
-      "Оптимизация отказоустойчивости",
+      "Круглосуточный мониторинг инфраструктуры",
+      "Реагирование по SLA с фиксированным временем",
+      "Условия выезда инженера в договоре",
+      "Ежемесячная отчётность по инцидентам",
     ],
-    cta: "Обсудить проект",
+    cta: "Подключить поддержку",
     popular: false,
   },
   {
-    name: "Monitoring & Observability",
+    name: "SLA в цифрах",
     price: "Custom",
-    description: "Мониторинг приложений и инфраструктуры 24×7",
+    description: "Прозрачные метрики реакции и восстановления",
     features: [
-      "Prometheus, Grafana, Alertmanager",
-      "Централизованное логирование ELK / Loki",
-      "Проактивные алерты и инцидент-менеджмент",
-      "Отчётность по SLA и рекомендациям",
+      "Время реакции и восстановления по каждому уровню критичности",
+      "Регламент эскалаций и ответственных",
+      "Проактивные алерты и контроль трендов",
+      "Сервисные отчёты и рекомендации",
     ],
-    cta: "Запросить консультацию",
+    cta: "Запросить SLA-модель",
     popular: true,
   },
   {
-    name: "Automation & Security",
+    name: "Гарантия One Point до 10 лет",
     price: "Custom",
-    description: "CI/CD и DevSecOps под задачи вашего бизнеса",
+    description: "Договорная гарантия и сервисный регламент TPM",
     features: [
-      "Внедрение и автоматизация CI/CD",
-      "Автоматизация тестирования и деплоя",
-      "Безопасность процессов поставки",
-      "Обучение команды DevOps-подходам",
+      "Условия покрытия и исключения закрепляются договором",
+      "Подготовка оборудования по регламенту",
+      "План профилактики и рекомендации по ресурсу",
+      "Единая зона ответственности One Point",
     ],
-    cta: "Связаться с нами",
+    cta: "Уточнить условия гарантии",
     popular: false,
   },
 ];
@@ -53,8 +53,8 @@ export function PricingSection() {
 
       <div className="container mx-auto px-4 relative z-10">
         <motion.div className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-4">DevOps <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">as a Service</span></h2>
-          <p className="max-w-2xl mx-auto text-lg text-muted-foreground">Сервисные пакеты для стабильной инфраструктуры, наблюдаемости и безопасной автоматизации поставки.</p>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-4">Поддержка 24×7 и <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">гарантия до 10 лет</span></h2>
+          <p className="max-w-2xl mx-auto text-lg text-muted-foreground">Отдельный сервисный блок One Point: мониторинг, SLA в цифрах и гарантийная ответственность нашей компании.</p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -62,7 +62,7 @@ export function PricingSection() {
             <motion.div key={index} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: index * 0.1 }} whileHover={{ scale: 1.03, y: -5 }}>
               <Card className={`relative h-full transition-all duration-300 ${plan.popular ? "border-primary/50 shadow-2xl shadow-primary/20 bg-gradient-to-b from-card to-primary/5" : "border-border hover:border-primary/30 hover:shadow-xl"}`}>
                 {plan.popular && (
-                  <div className="absolute -top-4 left-1/2 transform -translate-x-1/2"><Badge className="bg-gradient-to-r from-primary to-accent px-4 py-1 shadow-lg">Рекомендуем</Badge></div>
+                  <div className="absolute -top-4 left-1/2 transform -translate-x-1/2"><Badge className="bg-gradient-to-r from-primary to-accent px-4 py-1 shadow-lg">Ключевой блок</Badge></div>
                 )}
 
                 <CardHeader className="text-center pb-8 pt-8">

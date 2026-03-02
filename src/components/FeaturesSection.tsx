@@ -5,14 +5,14 @@ import { motion } from "motion/react";
 import { useRef, useState } from "react";
 
 const features = [
-  { icon: Server, title: "Enterprise Refurbished", description: "Восстановленное корпоративное оборудование, протестированное и готовое к эксплуатации по регламенту.", badge: "Core" },
-  { icon: Clock, title: "Быстрые сроки", description: "Поставка из наличия обычно за 1–2 недели без ожидания производственного цикла.", badge: "Core" },
-  { icon: Shield, title: "Гарантия до 10 лет", description: "Расширенная гарантия нашей компании с зафиксированными в договоре условиями покрытия и исключениями.", badge: "Enterprise" },
-  { icon: HeadphonesIcon, title: "Поддержка 24×7", description: "Круглосуточная техническая поддержка и мониторинг с реагированием и восстановлением по SLA.", badge: "Premium" },
-  { icon: Gauge, title: "SLA в цифрах", description: "Фиксация времени реакции, времени восстановления и условий выезда инженера.", badge: "Premium" },
-  { icon: Settings, title: "Отчётность сервиса", description: "Журнал инцидентов, выполненные работы и рекомендации по эксплуатации инфраструктуры.", badge: "Enterprise" },
-  { icon: Cloud, title: "DevOps as a Service", description: "CI/CD, IaC (Terraform, Ansible, Helm), автоматизация тестирования и деплоя, DevSecOps-практики.", badge: "Service" },
-  { icon: Workflow, title: "Monitoring & Observability", description: "Prometheus, Grafana, Alertmanager, ELK, Loki и Sentry для полной наблюдаемости.", badge: "Service" },
+  { icon: Clock, title: "Быстро", description: "1–2 недели поставка из наличия, без ожидания производственного цикла.", badge: "Почему One Point" },
+  { icon: Gauge, title: "Выгодно", description: "Ниже официального канала: вы платите за железо и реальный ресурс оборудования.", badge: "Почему One Point" },
+  { icon: Shield, title: "Надёжно", description: "Enterprise Refurbished: тестирование и регламентная подготовка перед вводом в эксплуатацию.", badge: "Почему One Point" },
+  { icon: HeadphonesIcon, title: "Ответственность", description: "SLA в цифрах + гарантия One Point до 10 лет с договорной фиксацией условий.", badge: "Почему One Point" },
+  { icon: Server, title: "Под задачи", description: "DR/Backup, VDI, тест/вторичные среды и плановое масштабирование инфраструктуры.", badge: "Почему One Point" },
+  { icon: Settings, title: "Сервисный регламент", description: "Журнал инцидентов, выполненные работы и рекомендации по дальнейшей эксплуатации.", badge: "TPM" },
+  { icon: Cloud, title: "Поддержка 24×7", description: "Мониторинг, алерты, реагирование и восстановление сервисов по согласованному SLA.", badge: "TPM" },
+  { icon: Workflow, title: "Вендорный стек", description: "HPE, Dell, Lenovo, Huawei, IBM, Cisco, NetApp, Pure Storage и другие enterprise-вендоры.", badge: "TPM" },
 ];
 
 function FeatureCard({ feature, index }: { feature: (typeof features)[0]; index: number }) {
@@ -54,8 +54,8 @@ export function FeaturesSection() {
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
       <div className="container mx-auto px-4 relative z-10">
         <motion.div className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-4">Ключевые <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">возможности и сервисы</span></h2>
-          <p className="max-w-2xl mx-auto text-lg text-muted-foreground">Решения для расширения мощностей, резервных контуров, VDI, тестовых и вторичных сред с полной сервисной ответственностью.</p>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-4">Почему <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">One Point</span></h2>
+          <p className="max-w-2xl mx-auto text-lg text-muted-foreground">Enterprise Refurbished + TPM/поддержка: быстрые сроки, понятная экономика и договорная ответственность по SLA.</p>
         </motion.div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {features.map((feature, index) => <FeatureCard key={index} feature={feature} index={index} />)}

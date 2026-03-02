@@ -6,25 +6,25 @@ import { motion } from "motion/react";
 
 const footerLinks = {
   services: [
-    { label: "Enterprise Refurbished", href: "#services" },
+    { label: "Почему One Point", href: "#services" },
     { label: "Поддержка 24×7", href: "#support" },
-    { label: "DevOps as a Service", href: "#infrastructure" },
-    { label: "Мониторинг и SLA", href: "#support" },
+    { label: "Поддержка 24×7 и SLA", href: "#infrastructure" },
+    { label: "Мониторинг и отчётность", href: "#support" },
   ],
   resources: [
-    { label: "Презентация", href: "#" },
-    { label: "Кейсы и проекты", href: "#clients" },
-    { label: "Технологический стек", href: "#" },
-    { label: "Регламент сервиса", href: "#" },
+    { label: "Коммерческое предложение", href: "#" },
+    { label: "FAQ", href: "#clients" },
+    { label: "Список вендоров", href: "#" },
+    { label: "Регламент поддержки", href: "#" },
   ],
   company: [
-    { label: "О компании", href: "#" },
-    { label: "15+ лет в IT", href: "#" },
-    { label: "5+ лет в DevOps", href: "#" },
+    { label: "О One Point", href: "#" },
+    { label: "B2B IT-инфраструктура", href: "#" },
+    { label: "Enterprise Refurbished", href: "#" },
     { label: "Контакты", href: "#" },
   ],
   legal: [
-    { label: "SLA договор", href: "#" },
+    { label: "SLA-договор", href: "#" },
     { label: "Условия гарантии", href: "#" },
     { label: "Политика безопасности", href: "#" },
   ],
@@ -46,8 +46,8 @@ export function Footer() {
       <div className="container mx-auto px-4 py-16 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 mb-12">
           <motion.div className="lg:col-span-4" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5 }}>
-            <div className="flex items-center space-x-2 mb-4"><div className="h-8 w-8 rounded-lg bg-gradient-to-br from-primary to-accent"></div><span className="font-semibold text-lg">Enterprise Refurbished</span></div>
-            <p className="text-muted-foreground mb-6 max-w-md text-sm">Поставляем и сопровождаем корпоративную инфраструктуру: от Enterprise Refurbished-оборудования до DevOps-автоматизации и круглосуточной поддержки.</p>
+            <div className="flex items-center space-x-2 mb-4"><div className="h-8 w-8 rounded-lg bg-gradient-to-br from-primary to-accent"></div><span className="font-semibold text-lg">One Point</span></div>
+            <p className="text-muted-foreground mb-6 max-w-md text-sm">Enterprise Refurbished для B2B: поставка обычно за 1–2 недели, SLA в цифрах, поддержка 24×7 и гарантия нашей компании до 10 лет.</p>
             <div className="flex flex-col sm:flex-row gap-2 mb-6"><Input placeholder="Email для связи" className="max-w-xs bg-background/50 border-border/50 focus:border-primary/50" /><Button className="bg-gradient-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/30 transition-all duration-300">Отправить</Button></div>
             <div className="flex items-center space-x-3">
               {socialLinks.map((social, index) => (
@@ -78,7 +78,7 @@ export function Footer() {
         <Separator className="mb-8 bg-border/50" />
 
         <div className="flex flex-col md:flex-row justify-between items-center">
-          <p className="text-sm text-muted-foreground mb-4 md:mb-0">© 2026 Enterprise Refurbished. All rights reserved.</p>
+          <p className="text-sm text-muted-foreground mb-4 md:mb-0">© 2026 One Point. All rights reserved.</p>
           <div className="flex items-center space-x-6 text-sm text-muted-foreground"><span>SLA 24×7</span><span>·</span><span>Гарантия до 10 лет</span></div>
         </div>
       </div>

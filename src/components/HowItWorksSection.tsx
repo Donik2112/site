@@ -2,10 +2,10 @@ import { motion } from "motion/react";
 import { ClipboardList, Wrench, CheckCircle2, Headphones } from "lucide-react";
 
 const steps = [
-  { icon: ClipboardList, title: "Аудит задачи", description: "Фиксируем целевую нагрузку, сценарии использования и требования к SLA/гарантии.", step: "01" },
-  { icon: Wrench, title: "Подбор и поставка", description: "Подбираем Enterprise Refurbished конфигурацию и поставляем оборудование в короткие сроки.", step: "02" },
-  { icon: CheckCircle2, title: "Ввод в эксплуатацию", description: "Развёртывание, проверка и передача готовой платформы с документацией и регламентом.", step: "03" },
-  { icon: Headphones, title: "24×7 сопровождение", description: "Мониторинг, алерты, инцидент-менеджмент и регулярная отчётность по согласованному SLA.", step: "04" },
+  { icon: ClipboardList, title: "Аудит требований", description: "Собираем требования, целевую конфигурацию и фиксируем SLA/гарантийные параметры.", step: "01" },
+  { icon: Wrench, title: "Подбор и поставка", description: "Подбираем и поставляем Enterprise Refurbished оборудование обычно за 1–2 недели.", step: "02" },
+  { icon: CheckCircle2, title: "Мониторинг и SLA", description: "Подключаем мониторинг, алерты и формализуем метрики реакции и восстановления.", step: "03" },
+  { icon: Headphones, title: "Поддержка 24×7", description: "Непрерывное сопровождение, отчётность и рекомендации по эксплуатации инфраструктуры.", step: "04" },
 ];
 
 export function HowItWorksSection() {
@@ -15,7 +15,7 @@ export function HowItWorksSection() {
       <div className="container mx-auto px-4 relative z-10">
         <motion.div className="text-center mb-16" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
           <h2 className="text-3xl md:text-4xl lg:text-5xl tracking-tight mb-4">Как мы <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">работаем</span></h2>
-          <p className="max-w-2xl mx-auto text-lg text-muted-foreground">Прозрачный цикл от аудита до долгосрочной поддержки с измеримыми SLA.</p>
+          <p className="max-w-2xl mx-auto text-lg text-muted-foreground">Прозрачный цикл One Point: от аудита до SLA-сопровождения 24×7 и регулярной отчётности.</p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
